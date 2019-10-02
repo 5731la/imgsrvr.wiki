@@ -2,7 +2,7 @@ Welcome to the imgsrvr wiki!
 
 # Keys
 
-Interested in becoming a part of the Imagen.Click community? Then you need a key! To be able to log in to Imagen.Click, you need a key. Read the next section to learn how to obtain one.
+Interested in becoming a part of the Imagen.Click community? Then you need a key! To be able to log in to Imagen.Click, you need a key. To obtain a key, email imagen.sales@gmail.com
 
 ## Types of keys
 
@@ -26,8 +26,3 @@ At Imagen.Click, we offer different pricing and size plans for your storage.
 ### Premium+ Plan
 * 9.99 / month
 * Unlimited storage
-
-
-## Obtaining a key
-
-To get a valid key and password for I
