@@ -6,7 +6,7 @@ Interested in becoming a part of the Imagen.Click community? Then you need a key
 
 ## Types of keys
 
-At Imagen.Click, we offer different pricing and size plans for your storage.
+At Imagen.Click, we offer different pricing and size plans for your storage. All payments **must be made through _PayPal**_
 
 ### Free plan
 * 15 Gigabytes of storage
