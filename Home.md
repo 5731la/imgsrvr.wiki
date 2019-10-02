@@ -20,6 +20,13 @@ At Imagen.Click, we offer different pricing and size plans for your storage.
 * No corruption protection
 
 ### Premium Plan
+* 4.99 / month
+* 500 Gigabytes of storage
+
+### Premium+ Plan
+* 9.99 / month
+* Unlimited storage
+
 
 ## Obtaining a key
 
